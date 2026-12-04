@@ -1,5 +1,24 @@
 [
   {
+    "slug": "yes-or-no-is-not-an-audit",
+    "title": "In Defense of Jensen Huang: Yes or No Is Not an Audit",
+    "date": "2026-12-03",
+    "categories": [
+      "Artificial Intelligence",
+      "Technology Policy"
+    ],
+    "tags": [
+      "NVIDIA",
+      "Export Controls",
+      "Congress",
+      "TikTok",
+      "Supply Chains"
+    ],
+    "excerpt": "\nI usually write about renderers, low-level systems, and infrastructure. Watching the December 3 Senate Banking Committee hearing, I kept thinking abo...",
+    "readingTime": 10,
+    "fileName": "yes-or-no-is-not-an-audit.md"
+  },
+  {
     "slug": "the-anti-ai-itch",
     "title": "Itch.io's AI Purge: Indie Developers Shouldn't Be Collateral Damage",
     "date": "2026-11-05",
